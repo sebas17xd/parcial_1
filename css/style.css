@@ -1,26 +1,25 @@
 :root {
   --accent: #d73b3b;     /* Rojo */
   --text: #222;          /* Texto principal */
-  --muted: #666;         /* Texto secundario */
+  --muted: #444;         /* Texto secundario */
   --maxwidth: 1100px;    /* Ancho máximo del contenido */
 }
 
-/* Reset básico */
+/* Reset */
 * {
-  box-sizing: border-box;
   margin: 0;
   padding: 0;
+  box-sizing: border-box;
 }
 
 body {
   font-family: "Helvetica Neue", Arial, sans-serif;
-  color: var(--text);
   background: #fff;
+  color: var(--text);
   line-height: 1.6;
 }
 
-/* ==================== */
-/* HEADER */
+/* Header */
 .topbar {
   background: var(--accent);
   color: #fff;
@@ -30,67 +29,93 @@ body {
   max-width: var(--maxwidth);
   margin: 0 auto;
   display: flex;
-  align-items: center;
   justify-content: space-between;
+  align-items: center;
 }
 .brand {
-  font-weight: 700;
-  font-size: 13px;
-  letter-spacing: 1px;
+  font-weight: bold;
+  font-size: 14px;
 }
 .menu a {
   color: #fff;
   text-decoration: none;
-  margin-left: 20px;
+  margin-left: 18px;
   font-size: 13px;
   text-transform: uppercase;
 }
 
-/* ==================== */
-/* MAIN */
+/* Main */
 .main {
   padding: 36px 10px;
 }
 .hero {
   max-width: var(--maxwidth);
-  margin: 0 auto;
+  margin: 0 auto 40px;
   text-align: center;
 }
 .hero h1 {
   margin-bottom: 16px;
-  font-weight: 400;
-  letter-spacing: 1px;
+  font-weight: 500;
+  color: var(--accent);
 }
 .region-text {
   text-align: justify;
-  margin-bottom: 22px;
-  color: var(--muted);
   font-size: 15px;
-}
-.intro {
   color: var(--muted);
-  margin-top: 12px;
+  margin-bottom: 20px;
 }
-
-/* Imagen principal */
 .main-image {
-  margin: 20px auto;
-  text-align: center;
+  margin-top: 20px;
 }
 .main-image img {
   max-width: 80%;
-  height: auto;
-  border-radius: 6px;
+  border-radius: 8px;
   box-shadow: 0 4px 12px rgba(0,0,0,0.2);
 }
 
-/* ==================== */
-/* FOOTER */
+/* Secciones de regiones */
+.region {
+  max-width: var(--maxwidth);
+  margin: 40px auto;
+}
+.region h1 {
+  margin-bottom: 20px;
+  text-align: center;
+  color: var(--accent);
+}
+.region-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+}
+.region-image img {
+  max-width: 300px;
+  border-radius: 6px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.region-text {
+  flex: 1;
+  min-width: 260px;
+  text-align: justify;
+  font-size: 15px;
+  color: var(--muted);
+}
+
+/* Imagen Nariño más pequeña y centrada */
+.narino-img {
+  max-width: 200px;   /* Tamaño más pequeño */
+  display: block;
+  margin: 0 auto;     /* Centrada */
+}
+
+/* Footer */
 .footer {
   background: var(--accent);
   color: #fff;
   padding: 36px 10px;
-  margin-top: 30px;
+  margin-top: 40px;
 }
 .footer-content {
   max-width: var(--maxwidth);
@@ -98,5 +123,4 @@ body {
   text-align: center;
   text-transform: uppercase;
   font-size: 12px;
-  letter-spacing: 0.6px;
 }
