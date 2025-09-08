@@ -1,0 +1,102 @@
+:root {
+  --accent: #d73b3b;     /* Rojo */
+  --text: #222;          /* Texto principal */
+  --muted: #666;         /* Texto secundario */
+  --maxwidth: 1100px;    /* Ancho máximo del contenido */
+}
+
+/* Reset básico */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  color: var(--text);
+  background: #fff;
+  line-height: 1.6;
+}
+
+/* ==================== */
+/* HEADER */
+.topbar {
+  background: var(--accent);
+  color: #fff;
+  padding: 14px 10px;
+}
+.topbar-inner {
+  max-width: var(--maxwidth);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.brand {
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+.menu a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 13px;
+  text-transform: uppercase;
+}
+
+/* ==================== */
+/* MAIN */
+.main {
+  padding: 36px 10px;
+}
+.hero {
+  max-width: var(--maxwidth);
+  margin: 0 auto;
+  text-align: center;
+}
+.hero h1 {
+  margin-bottom: 16px;
+  font-weight: 400;
+  letter-spacing: 1px;
+}
+.region-text {
+  text-align: justify;
+  margin-bottom: 22px;
+  color: var(--muted);
+  font-size: 15px;
+}
+.intro {
+  color: var(--muted);
+  margin-top: 12px;
+}
+
+/* Imagen principal */
+.main-image {
+  margin: 20px auto;
+  text-align: center;
+}
+.main-image img {
+  max-width: 80%;
+  height: auto;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* ==================== */
+/* FOOTER */
+.footer {
+  background: var(--accent);
+  color: #fff;
+  padding: 36px 10px;
+  margin-top: 30px;
+}
+.footer-content {
+  max-width: var(--maxwidth);
+  margin: 0 auto;
+  text-align: center;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 0.6px;
+}
